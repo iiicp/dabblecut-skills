@@ -1,0 +1,12 @@
+{
+  "name": "dabblecut-marketplace",
+  "interface": {"displayName": "DabbleCut"},
+  "plugins": [
+    {
+      "name": "dabblecut",
+      "source": {"source": "local", "path": "./plugins/dabblecut"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Creativity"
+    }
+  ]
+}

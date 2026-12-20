@@ -1,0 +1,7 @@
+# Fine-tune
+
+Read [workflow checks](workflow.md). Resolve selection and references with inspect_selection, resolve_time, get_editing_context and get_clip_lineage. Bind the exact revision, clip IDs, local times, requested fields and protected items. Compare get_manual_adjustments and get_timeline_changes before proposing a change. Keep hand edits, audio, graphics, masks, locks and unrelated tracks. Never substitute a fresh assembly for a requested adjustment.
+
+Use describe_clip_properties and list_property_options for current values and constraints. For a panoramic shot inspect actual projected views at the entry, midpoint and exit. Preserve intentional anchors, check the longitude seam and limit motion to the requested interval. For timing changes recheck audio binding, speech boundaries, keyframe clocks, transitions and the next cut. Check the live schema of the narrowest matching prepare tool. For compatible linked changes use prepare_batch as one reversible proposal. Resolve ambiguity before writing.
+
+Inspect the proposal diff against the requested scope. Compare before and after at equal times with preview_range and review_sequence, including both neighboring cuts. Recheck duration, canvas, selection and protected fields. If mismatched, stop and preserve the original. Use derive_proposal only from a still-valid revision. Apply exclusively under the entry's authorization rules. Verify the resulting edit, its receipt and undo boundary before claiming success.

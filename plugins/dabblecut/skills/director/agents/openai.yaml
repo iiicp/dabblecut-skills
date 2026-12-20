@@ -1,0 +1,6 @@
+interface:
+  display_name: "DabbleCut"
+  short_description: "Cut highlights, promos and product demos in Studio"
+  default_prompt: "Use $director to preview a highlight reel from my latest footage."
+policy:
+  allow_implicit_invocation: true

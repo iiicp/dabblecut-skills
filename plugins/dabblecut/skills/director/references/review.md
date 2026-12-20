@@ -1,0 +1,5 @@
+# Review
+
+For inspection use review mode, live reads and readOnly=true for playback. Read [workflow checks](workflow.md). Identify the requested version, source or export. Do not create a project, save analysis, prepare edits or deliver. At each cut review the last outgoing frame, overlap, first incoming frame and settled image. Check the target aspect, subject, action, screen direction, motion, clipped edges, captions, transitions, audible timing and ending. Inspect review_sequence pages including continuity warnings. Treat measurements as review prompts. Verify questionable areas on screen. Distinguish source defects from reframing or rendering defects.
+
+For an existing export use list_exports, verify_export and compare_export_frames where available. Compare matching project and export times, account for different frame rates and check the actual encoded file, dimensions, duration and sound. Report gaps, timecoded observations and uncertainty. No proposed fix changes the project without a new instruction.

@@ -1,0 +1,218 @@
+[
+  {
+    "name": "find_highlights"
+  },
+  {
+    "name": "save_analysis"
+  },
+  {
+    "name": "read_analysis"
+  },
+  {
+    "name": "read_analysis_coverage"
+  },
+  {
+    "name": "review_edit_plan"
+  },
+  {
+    "name": "save_edit_plan"
+  },
+  {
+    "name": "list_edit_plans"
+  },
+  {
+    "name": "read_edit_plan"
+  },
+  {
+    "name": "prepare_version"
+  },
+  {
+    "name": "apply_version"
+  },
+  {
+    "name": "read_version"
+  },
+  {
+    "name": "analyze_material"
+  },
+  {
+    "name": "plan_camera_path"
+  },
+  {
+    "name": "plan_source_follow"
+  },
+  {
+    "name": "review_sequence"
+  },
+  {
+    "name": "track_subject"
+  },
+  {
+    "name": "prepare_follow"
+  },
+  {
+    "name": "get_projection_context"
+  },
+  {
+    "name": "convert_coordinates"
+  },
+  {
+    "name": "project_region"
+  },
+  {
+    "name": "inspect_visibility"
+  },
+  {
+    "name": "solve_camera_framing"
+  },
+  {
+    "name": "sample_projection_path"
+  },
+  {
+    "name": "describe_clip_properties"
+  },
+  {
+    "name": "list_property_options"
+  },
+  {
+    "name": "prepare_property_edit"
+  },
+  {
+    "name": "get_editing_context"
+  },
+  {
+    "name": "get_timeline_changes"
+  },
+  {
+    "name": "get_clip_lineage"
+  },
+  {
+    "name": "get_manual_adjustments"
+  },
+  {
+    "name": "prepare_timeline"
+  },
+  {
+    "name": "list_history"
+  },
+  {
+    "name": "read_history"
+  },
+  {
+    "name": "derive_proposal"
+  },
+  {
+    "name": "list_generated"
+  },
+  {
+    "name": "prepare_finishing"
+  },
+  {
+    "name": "prepare_generated"
+  },
+  {
+    "name": "list_exports"
+  },
+  {
+    "name": "compare_export_frames"
+  },
+  {
+    "name": "verify_export"
+  },
+  {
+    "name": "read_captions"
+  },
+  {
+    "name": "analyze_rhythm"
+  },
+  {
+    "name": "read_audio_cues"
+  },
+  {
+    "name": "search_resources"
+  },
+  {
+    "name": "inspect_resource"
+  },
+  {
+    "name": "prepare_speech_cut"
+  },
+  {
+    "name": "prepare_duck"
+  },
+  {
+    "name": "prepare_resource"
+  },
+  {
+    "name": "get_project_context"
+  },
+  {
+    "name": "inspect_selection"
+  },
+  {
+    "name": "resolve_time"
+  },
+  {
+    "name": "prepare_patch"
+  },
+  {
+    "name": "preview_range"
+  },
+  {
+    "name": "discard_proposal"
+  },
+  {
+    "name": "apply_proposal"
+  },
+  {
+    "name": "read_receipt"
+  },
+  {
+    "name": "create_project"
+  },
+  {
+    "name": "compare_actions"
+  },
+  {
+    "name": "extract_frames"
+  },
+  {
+    "name": "render_panorama_view"
+  },
+  {
+    "name": "close_frames"
+  },
+  {
+    "name": "view_to_panorama"
+  },
+  {
+    "name": "panorama_to_view"
+  },
+  {
+    "name": "set_canvas"
+  },
+  {
+    "name": "prepare_preview"
+  },
+  {
+    "name": "show_preview"
+  },
+  {
+    "name": "discard_preview"
+  },
+  {
+    "name": "apply_preview"
+  },
+  {
+    "name": "check_access"
+  },
+  {
+    "name": "list_export_access"
+  },
+  {
+    "name": "open_export"
+  },
+  {
+    "name": "prepare_batch"
+  }
+]

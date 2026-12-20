@@ -1,0 +1,64 @@
+{
+  "name": "dabblecut",
+  "version": "1.5.0",
+  "description": "Edit 360° and standard video in Codex with DabbleCut. Turn footage into editable highlights, promos, and product demos using natural language.",
+  "author": {
+    "name": "DabbleCut",
+    "url": "https://www.dabblecut.com/"
+  },
+  "homepage": "https://www.dabblecut.com/",
+  "skills": "./skills/",
+  "keywords": [
+    "dabblecut",
+    "video editing",
+    "360 video",
+    "reframing",
+    "highlight reel",
+    "camera keyframes",
+    "transitions",
+    "captions",
+    "promo",
+    "product demo"
+  ],
+  "interface": {
+    "displayName": "DabbleCut",
+    "developerName": "DabbleCut",
+    "category": "Creativity",
+    "capabilities": [
+      "Preview a highlight reel",
+      "Create promos and product demos",
+      "Reframe 360° footage",
+      "Fine-tune individual shots",
+      "Style titles and transitions",
+      "Review edits with timestamps",
+      "Save drafts and export video"
+    ],
+    "brandColor": "#151914",
+    "brandColorDark": "#D6FC68",
+    "logo": "./assets/icon.svg",
+    "composerIcon": "./assets/icon.svg",
+    "shortDescription": "Edit highlights and promos",
+    "defaultPrompt": [
+      "Use DabbleCut to preview a 10-second highlight reel from my clips. Keep the original sound and end on the best action.",
+      "Use DabbleCut to turn my 360° footage into a vertical clip. Keep the rider in frame through the turn.",
+      "Use DabbleCut to preview a product demo from my recording. Show one benefit and close with my brand."
+    ],
+    "longDescription": "Describe the edit in your own language and preview it beside your conversation. DabbleCut turns standard and 360° clips into editable highlights, promos and product demos. Show a feature using your own recording and finish with your brand. Follow a rider through a turn, reframe a panoramic shot for vertical video or move closer in just one shot while keeping the other cuts and music in place. Try titles and transitions on your footage, then open the timeline to adjust camera keyframes, captions and sound. Editing requires a DabbleCut Studio sign-in and a Codex side browser with WebMCP. You choose what to import and can authorize draft saves and exports. Available export settings depend on your project, device and account.",
+    "websiteURL": "https://www.dabblecut.com/",
+    "supportURL": "https://www.dabblecut.com/help/en.html",
+    "privacyPolicyURL": "https://www.dabblecut.com/privacy/",
+    "termsOfServiceURL": "https://www.dabblecut.com/terms/"
+  },
+  "extensions": {
+    "com.openai": {
+      "publication": {
+        "translations": {
+          "zh-CN": {
+            "subtitle": "对话剪高光与宣传片，支持 360° 全景",
+            "description": "用自己的语言说出想法，在对话旁边预览成片。DabbleCut 能把普通视频和 360° 全景素材剪成高光、宣传片和产品演示，保留可继续精剪的时间线。让镜头跟着骑手过弯，把全景重新取景为竖屏，或只拉近第四镜，保留其他剪口和配乐。先在实际画面上试播标题和转场，再展开时间线微调相机关键帧、字幕和声音。剪辑需要登录 DabbleCut Studio，并使用支持 WebMCP 的 Codex 侧边浏览器。你选择导入哪些素材，也可以授权保存草稿和导出。可用导出规格取决于工程、设备与账号权益。"
+          }
+        }
+      }
+    }
+  }
+}
