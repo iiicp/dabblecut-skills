@@ -4,9 +4,14 @@ Edit 360° and standard video in Codex with DabbleCut. Turn footage into editabl
 
 ## Install
 
-Use the latest GitHub Release for a fixed version, or clone the repository for the current branch. If using a release, extract the marketplace ZIP and open the folder containing this README, including its hidden .agents directory.
+To install **v1.6.0**, run these commands in a terminal with the Codex CLI.
 
-Open a terminal at the marketplace root and run the following Codex CLI commands.
+```sh
+codex plugin marketplace add iiicp/dabblecut-skills --ref v1.6.0
+codex plugin add dabblecut@dabblecut-marketplace
+```
+
+Alternatively, download **Source code (zip)** from the GitHub Release and extract it. In the folder containing this README and the hidden `.agents` directory, run the following commands.
 
 ```sh
 codex plugin marketplace add .
@@ -20,6 +25,10 @@ This package targets Codex. Other assistants may read the Skill. Editing also re
 ## Try it
 
 > Use DabbleCut to preview a 10-second highlight reel from my footage. Keep the original audio. Do not save or export.
+
+> From this workshop recording, preview a 20-second cut showing the material before, the key step and the finished piece. Keep the tool sounds and let the last one fade naturally.
+
+> Review the current cut. Tell me where the action or sound jumps and give me the timecodes. Leave the edit unchanged.
 
 > Move closer to the subject in shot four. Keep the other shots and music unchanged.
 
